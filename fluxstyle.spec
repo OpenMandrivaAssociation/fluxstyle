@@ -1,6 +1,6 @@
 Name:           fluxstyle
 Version:        1.0.1
-Release:        6
+Release:        7
 Summary:        A graphical style manager for Fluxbox
 
 Group:          Graphical desktop/Other
